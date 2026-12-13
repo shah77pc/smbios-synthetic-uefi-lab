@@ -1,0 +1,22 @@
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = SmbiosOverride
+  FILE_GUID                      = 1A3F75DB-82BE-4E7D-87FA-CF5191B36A18
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = SmbiosOverrideEntry
+
+[Sources]
+  SmbiosOverride.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  UefiApplicationEntryPoint
+  UefiBootServicesTableLib
+  UefiLib
+  BaseMemoryLib
+
+[Protocols]
+  gEfiSmbiosProtocolGuid
