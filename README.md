@@ -66,8 +66,8 @@ From the `synthetic` directory:
 py -3 -m unittest -v
 ```
 
-The published tree's six tests passed. They generate and validate 10,000 seeds, check byte reproducibility for boundary seeds, confirm seed-specific identity variation, inspect component serial separation, and deliberately corrupt headers, terminators, handles, and cross-record references to verify rejection. The suite runs the Python generator and validator offline.
+Six tests pass. They generate and validate 10,000 seeds, check byte reproducibility for boundary seeds, confirm seed-specific identity variation, inspect component serial separation, and deliberately corrupt headers, terminators, handles, and cross-record references to verify rejection. The suite runs the Python generator and validator offline.
 
-## Provenance
+## Dependencies
 
-The UEFI module and generator come from local experimental artifacts. The C module uses EDK II protocol and library interfaces. The published files contain the project-specific source and its offline tests.
+The C module uses EDK II protocol and library interfaces. The Python generator and tests use standard-library modules.
